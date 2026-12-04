@@ -1,25 +1,53 @@
 backend:
   name: github
-  repo: juliosilvar/juliosilvarmemorias
+  repo: ceblaze02-crypto/pruebajuliomod
   branch: main
   auth_scope: repo
   base_url: https://decap-oauth.vercel.app
   auth_endpoint: /api/auth
   client_id: Ov23lijNtXtjHU8X9MyK
-  locale: 'es'
+
+# `locale` va en la raíz, no dentro de `backend`.
+locale: 'es'
+
+# Las imágenes subidas desde el CMS se guardan en /images y se publican como /images/...
 media_folder: "images"
 public_folder: "/images"
 
+# Único contenido editable: fotos (imagen + descripción) y videos (URL + portada).
 collections:
   - name: "galeria"
-    label: "Galería de Fotos"
-    folder: "data/galeria"
-    create: true
-    slug: "{{slug}}"
-    extension: "yaml"
-    format: "yaml"
-    fields:
-      - { label: "Título", name: "titulo", widget: "string" }
-      - { label: "Descripción", name: "descripcion", widget: "text" }
-      - { label: "Imagen miniatura", name: "miniatura", widget: "image" }
-      - { label: "Imagen original", name: "original", widget: "image" }
+    label: "Álbum de fotos"
+    files:
+      - name: "fotos"
+        label: "Fotos del álbum"
+        file: "data/galeria.json"
+        format: "json"
+        fields:
+          - label: "Fotos"
+            name: "fotos"
+            widget: "list"
+            summary: "{{fields.titulo}}"
+            fields:
+              - { label: "Título", name: "titulo", widget: "string" }
+              - { label: "Descripción", name: "descripcion", widget: "text" }
+              - { label: "Imagen miniatura", name: "miniatura", widget: "image", hint: "Imagen pequeña que aparece en la galería" }
+              - { label: "Imagen original", name: "original", widget: "image", hint: "Imagen que se abre al hacer clic" }
+
+  - name: "videos"
+    label: "Videos"
+    files:
+      - name: "videos"
+        label: "Videos y recuerdos"
+        file: "data/videos.json"
+        format: "json"
+        fields:
+          - label: "Videos"
+            name: "videos"
+            widget: "list"
+            summary: "{{fields.titulo}}"
+            fields:
+              - { label: "Título", name: "titulo", widget: "string" }
+              - { label: "Descripción", name: "descripcion", widget: "text", required: false }
+              - { label: "URL del video (YouTube/Vimeo)", name: "video", widget: "string", hint: "Ej: https://www.youtube.com/watch?v=ID" }
+              - { label: "Imagen de portada", name: "portada", widget: "image", hint: "Imagen que se ve antes de reproducir" }
