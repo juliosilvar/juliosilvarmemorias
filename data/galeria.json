@@ -38,87 +38,93 @@
     },
     {
       "titulo": "Plaza de Armas Pucallpa 2012",
-      "descripcion": "",
+      "descripcion": "1",
       "miniatura": "images/gallery-masonry-7-370x256.jpg",
       "original": "images/gallery-original-7.jpg"
     },
     {
       "titulo": "Aguas Sulfurosas Tingo Maria 2024",
-      "descripcion": "",
+      "descripcion": "2",
       "miniatura": "images/gallery-masonry-8-370x464.jpg",
       "original": "images/gallery-original-8.jpg"
     },
     {
       "titulo": "Año Nuevo 2024",
-      "descripcion": "",
+      "descripcion": "3",
       "miniatura": "images/gallery-masonry-9-370x256.jpg",
       "original": "images/gallery-original-9.jpg"
     },
     {
       "titulo": "Laguna de los Milagros Tingo María 2024",
-      "descripcion": "",
+      "descripcion": "4",
       "miniatura": "images/gallery-masonry-10-370x464.jpg",
       "original": "images/gallery-original-10.jpg"
     },
     {
       "titulo": "Día del Padre 2022",
-      "descripcion": "",
+      "descripcion": "5",
       "miniatura": "images/gallery-masonry-11-370x464.jpg",
       "original": "images/gallery-original-11.jpg"
     },
     {
       "titulo": "Rinconcito Huánuqueño 2022",
-      "descripcion": "",
+      "descripcion": "6",
       "miniatura": "images/gallery-masonry-12-370x256.jpg",
       "original": "images/gallery-original-12.jpg"
     },
     {
       "titulo": "Ingreso Laguna de Los Milagros 2024",
-      "descripcion": "",
+      "descripcion": "7",
       "miniatura": "images/gallery-masonry-13-370x256.jpg",
       "original": "images/gallery-original-13.jpg"
     },
     {
       "titulo": "Cumpleaños de mi Señora 2021",
-      "descripcion": "",
+      "descripcion": "8",
       "miniatura": "images/gallery-masonry-14-370x464.jpg",
       "original": "images/gallery-original-14.jpg"
     },
     {
       "titulo": "Plazuela Real Plaza 2013",
-      "descripcion": "",
+      "descripcion": "9",
       "miniatura": "images/gallery-masonry-15-370x256.jpg",
       "original": "images/gallery-original-15.jpg"
     },
     {
       "titulo": "Laguna Viña del Río 2013",
-      "descripcion": "",
+      "descripcion": "10",
       "miniatura": "images/gallery-masonry-16-370x464.jpg",
       "original": "images/gallery-original-16.jpg"
     },
     {
       "titulo": "Feria Navideña Amarilis 2013",
-      "descripcion": "",
+      "descripcion": "11",
       "miniatura": "images/gallery-masonry-17-370x464.jpg",
       "original": "images/gallery-original-17.jpg"
     },
     {
       "titulo": "Centro Arqueologico Kotosh 2014",
-      "descripcion": "",
+      "descripcion": "12",
       "miniatura": "images/gallery-masonry-18-370x256.jpg",
       "original": "images/gallery-original-18.jpg"
     },
     {
       "titulo": "Cumpleaños de mi Señora 2022",
-      "descripcion": "",
+      "descripcion": "13",
       "miniatura": "images/gallery-masonry-19-370x256.jpg",
       "original": "images/gallery-original-19.jpg"
     },
     {
       "titulo": "Laguna de los Milagros Tingo María 2024",
-      "descripcion": "",
+      "descripcion": "14",
       "miniatura": "images/gallery-masonry-20-370x464.jpg",
       "original": "images/gallery-original-20.jpg"
+    },
+    {
+      "miniatura": "/images/55b200c9-2079-40d5-a2a5-8529a656fd0d-1_all_1631.jpg",
+      "original": "/images/55b200c9-2079-40d5-a2a5-8529a656fd0d-1_all_1631.jpg",
+      "titulo": "En el cumpleaños de Mamá ",
+      "descripcion": "Aún cuando no eras muy expresivo siempre la amaste, cuidaste y protegiste. Nos enseñaste a quererla amarla y cuidarla "
     }
   ]
 }
